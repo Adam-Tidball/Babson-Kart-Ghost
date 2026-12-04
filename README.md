@@ -16,9 +16,9 @@ sample is absolute; every later one is the delta from the previous sample.
 ## Why it's useful for validation
 Decode the positions and reconstruct per-step speed (`distance between samples ÷ dt`):
 - An honest run never exceeds top speed plus its boost allowance.
-- `ghost.s.length / 4` should equal `time / dt`.
+- `ghost.s.length / 4` should equal `time / dt`, rounded up (the final partial step is recorded as a whole sample).
 
-For this run: 935 samples, ~2,430 m driven, mean ~26 m/s, peak ~40.7 m/s — all within
+For this run: 935 samples, ~2,445 m driven, mean ~26 m/s, peak ~40.7 m/s — all within
 legal bounds (base top speed + drift/rocket boosts, with downhill). Compared against the
 accepted clean 1:36.9, the two sit in the same speed regime, which is what a ghost-speed
 check would (correctly) accept while still rejecting a run with impossible speeds.
