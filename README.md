@@ -22,3 +22,6 @@ For this run: 935 samples, ~2,430 m driven, mean ~26 m/s, peak ~40.7 m/s — all
 legal bounds (base top speed + drift/rocket boosts, with downhill). Compared against the
 accepted clean 1:36.9, the two sit in the same speed regime, which is what a ghost-speed
 check would (correctly) accept while still rejecting a run with impossible speeds.
+
+## The Screenshot
+<img width="1490" height="810" alt="Screenshot 2026-12-03 at 6 46 30 PM" src="https://github.com/user-attachments/assets/0f219596-d6ec-4f2f-bbb3-1059b96c63e0" />
